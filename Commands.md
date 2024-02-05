@@ -13,8 +13,8 @@ There is only one command: **/punchstaff**\
 **Description:** Reload config and some checks (Restart recommended)\
 **Permission:** alonsoaliaga.punchstaff.admin(Configurable)
 
-[B]Permission to punch staffs
-Permission:[/B] alonsoaliaga.punchstaff.donor (Configurable)
+### Permission to punch staffs
+**Permission:** alonsoaliaga.punchstaff.donor (Configurable)
 
-[B]Permission to be punched by donors
-Permission:[/B] alonsoaliaga.punchstaff.staff (Configurable)
+### Permission to be punched by donors
+--Permission:** alonsoaliaga.punchstaff.staff (Configurable)
