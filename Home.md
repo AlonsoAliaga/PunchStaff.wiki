@@ -10,7 +10,7 @@ This plugin allows your donors to punch staffs in the sky like a big network.\
 - [Issue tracker](https://github.com/AlonsoAliaga/PunchStaff/issues)
 - [Donate](https://paypal.me/AlonsoAliaga)
 - [bStats](https://bstats.org/plugin/bukkit/PunchStaff)
-- [DeveloperAPI](https://github.com/AlonsoAliaga/BetterProfiles/wiki/Developer API)
+- [DeveloperAPI](https://github.com/AlonsoAliaga/PunchStaff/wiki/DeveloperAPI)
 
 ## Plugin statistics
 ![bStats.org](https://bstats.org/signatures/bukkit/PunchStaff.svg)
