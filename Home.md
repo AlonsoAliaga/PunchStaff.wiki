@@ -1,7 +1,7 @@
 ## Welcome to the PunchStaff wiki!
 ![Logo](https://i.imgur.com/YpwE8RB.png)
 
-# BetterSocial
+# PunchStaff
 This plugin allows your donors to punch staffs in the sky like a big network.\
 \
 **This plugin does NOT include any other system.**
