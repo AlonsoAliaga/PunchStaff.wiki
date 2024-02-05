@@ -8,10 +8,6 @@ PunchStaffAPI can be used to make some actions easily.
 + Force a donor to punch a staff. Returns false if players are null or are not online.
 ### `boolean punchPlayer(Player donor, Player staff, boolean addCooldownIfPossible)`
 + Force a donor to punch a staff adding cooldown if possible. Returns false if players are null or are not online.
-### ``
-+ 
-### ``
-+ 
 
 ## Available events
 ### `StaffPunchEvent`
