@@ -7,4 +7,4 @@
 ## Plugin stats
 + [bStats](https://bstats.org/plugin/bukkit/BetterProfiles/8758)
 ## Developer API
-+ [PunchStaffAPI](https://github.com/AlonsoAliaga/PunchStaff/wiki/PunchStaffAPI)
++ [DeveloperAPI](https://github.com/AlonsoAliaga/PunchStaff/wiki/DeveloperAPI)
