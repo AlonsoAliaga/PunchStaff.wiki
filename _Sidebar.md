@@ -7,4 +7,4 @@
 ## Plugin stats
 + [bStats](https://bstats.org/plugin/bukkit/BetterProfiles/8758)
 ## Developer API
-+ [BetterProfilesAPI](https://www.spigotmc.org/resources/83573/)
++ [PunchStaffAPI](https://github.com/AlonsoAliaga/PunchStaff/wiki/PunchStaffAPI)
