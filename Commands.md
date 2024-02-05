@@ -17,4 +17,4 @@ There is only one command: **/punchstaff**\
 **Permission:** alonsoaliaga.punchstaff.donor (Configurable)
 
 ### Permission to be punched by donors
---Permission:** alonsoaliaga.punchstaff.staff (Configurable)
+**Permission:** alonsoaliaga.punchstaff.staff (Configurable)
